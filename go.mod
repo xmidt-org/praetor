@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/praetor instead.
 module github.com/xmidt-org/praetor
 
 go 1.26.10

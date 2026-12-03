@@ -1,9 +1,12 @@
 # praetor
 
+> [!IMPORTANT]
+> **This repository has moved and is archived.** Development continues at
+> [https://github.com/rdkcentral/praetor](https://github.com/rdkcentral/praetor).
+> Please open issues and pull requests there.
+
 praetor integrates go.uber.org/fx with consul.
 
-[![Build Status](https://github.com/xmidt-org/praetor/workflows/CI/badge.svg)](https://github.com/xmidt-org/praetor/actions)
-[![codecov.io](http://codecov.io/github/xmidt-org/praetor/coverage.svg?branch=main)](http://codecov.io/github/xmidt-org/praetor?branch=main)
 [![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/praetor/blob/main/LICENSE)
 [![GitHub release](https://img.shields.io/github/release/xmidt-org/praetor.svg)](https://github.com/xmidt-org/praetor/releases)
 [![PkgGoDev](https://pkg.go.dev/badge/github.com/xmidt-org/praetor)](https://pkg.go.dev/github.com/xmidt-org/praetor)
